@@ -1,4 +1,4 @@
-# Samanvay — One Nation, One Material Code
+# Samanvay One Nation, One Material Code
 
 *Similarity proposes. Standards decide. Stewards approve. The ledger remembers.*
 
